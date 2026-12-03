@@ -23,7 +23,6 @@ PDF Rox aims to provide a simple and convenient way to organize and manage PDF d
 
 - App Name: PDF Rox
 - Category: Productivity / PDF Management
-- Platform: Android (if applicable)
 - Developer: Atul Kumar
 
 ## 🚀 Future Improvements
